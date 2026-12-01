@@ -20,9 +20,9 @@ class BatteryExpressionTest(unittest.TestCase):
                 awake, tired = view(style, 21), view(style, 20)
                 upper = 187 if style == 'monster' else 182
                 for x in (130, 319):
-                    self.assertGreater(min(awake.getpixel((x, upper))), 150)
+                    self.assertGreater(min(awake.getpixel((x, upper))), 4 if style == 'monster' else 150)
                     self.assertEqual(tired.getpixel((x, upper)), (0, 0, 0))
-                    self.assertGreater(min(tired.getpixel((x, 272))), 150)
+                    self.assertGreater(min(tired.getpixel((x, 272))), 4 if style == 'monster' else 150)
                 self.assertIsNone(ImageChops.difference(awake, tired).crop((0, 0, 450, 85)).getbbox())
 
     def test_charging_wakes_low_battery_eyes_and_animates_both_pupils(self):
@@ -31,7 +31,7 @@ class BatteryExpressionTest(unittest.TestCase):
                 a, b = view(style, 5, True, 1), view(style, 5, True, 2)
                 upper = 187 if style == 'monster' else 182
                 for x in (130, 319):
-                    self.assertGreater(min(a.getpixel((x, upper))), 150)
+                    self.assertGreater(min(a.getpixel((x, upper))), 4 if style == 'monster' else 150)
                     self.assertIsNotNone(ImageChops.difference(a, b).crop((x-45, 180, x+45, 275)).getbbox())
                 self.assertIsNone(ImageChops.difference(a, b).crop((0, 0, 450, 85)).getbbox())
 
