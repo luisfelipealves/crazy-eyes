@@ -17,19 +17,20 @@ def assert_mood(picture, style, tired):
     for origin in (54, 243):
         if max(picture.getpixel((origin + 76, 187 if style == 'monster' else 182))) > 30:
             raise AssertionError(f'{style}: upper eyelid did not close at20% battery')
-        if min(picture.getpixel((origin + 76, 272))) < 150:
+        if min(picture.getpixel((origin + 76, 272))) < (4 if style == 'monster' else 150):
             raise AssertionError(f'{style}: tired eye is missing or fully blinking')
         if max(picture.getpixel((origin + 3, 126))) > 30:
             raise AssertionError(f'{style}: mood mask produced a rectangular overlay')
 
 
-def pupil_widths(picture):
+def pupil_widths(picture, style=None):
     """Horizontal iris extent is unaffected by the ordinary vertical blink."""
     picture = picture.convert('RGB').resize((450, 450))
     widths = []
     for origin in (54, 243):
         def iris(x):
-            return min(picture.getpixel((origin + x, 226))) < 160
+            pixel = picture.getpixel((origin + x, 226))
+            return max(pixel) < 23 if style == 'monster' else min(pixel) < 160
         if not iris(76):
             raise AssertionError('Pupil center is not visible')
         # Reflections can split a row into separate runs. Measure the outer
@@ -98,7 +99,7 @@ def run(style, output):
             picture = capture('pulse-' + str(len(traces)))
             try:
                 assert_mood(picture, style, False)
-                traces.append(pupil_widths(picture))
+                traces.append(pupil_widths(picture, style))
             except AssertionError:
                 if time.monotonic() >= deadline + 8: raise
             time.sleep(.25)

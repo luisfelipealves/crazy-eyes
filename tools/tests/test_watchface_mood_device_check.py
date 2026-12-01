@@ -19,7 +19,7 @@ class BatteryNativeProbeTest(unittest.TestCase):
     def test_horizontal_pulse_is_visible_on_both_pupils(self):
         for style in STYLES:
             widths = [pupil_widths(render_preview(XML, values={'CONFIGURATION.eye_style': style,
-                'BATTERY_CHARGING_STATUS': True, 'SECOND_MILLISECOND': seconds}))
+                'BATTERY_CHARGING_STATUS': True, 'SECOND_MILLISECOND': seconds}), style)
                 for seconds in (1, 2, 3, 4)]
             for eye in (0, 1): self.assertGreaterEqual(max(w[eye] for w in widths) - min(w[eye] for w in widths), 4)
 
@@ -30,7 +30,7 @@ class BatteryNativeProbeTest(unittest.TestCase):
                 image = render_preview(XML, values={'CONFIGURATION.eye_style': style, 'SECOND_MILLISECOND': seconds})
                 try: assert_style(image, style)
                 except AssertionError: continue
-                widths.append(pupil_widths(image))
+                widths.append(pupil_widths(image, style))
             for eye in (0, 1): self.assertLess(max(w[eye] for w in widths) - min(w[eye] for w in widths), 4)
 
 

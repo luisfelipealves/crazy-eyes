@@ -59,9 +59,9 @@ class WatchfaceCustomizationTest(unittest.TestCase):
 
     def test_cat_and_alien_have_their_own_outer_shapes(self):
         self.assertEqual(configured('cat').getpixel((130, 132)), (0, 0, 0))
-        skin = configured('monster').getpixel((130, 182))
-        self.assertGreater(skin[1], 80)
-        self.assertGreater(skin[1], skin[0] + 10)
+        skin = configured('monster').getpixel((130, 157))
+        self.assertGreater(min(skin), 60)
+        self.assertLess(max(skin) - min(skin), 35)
 
     def test_ambient_matches_each_style_and_stays_within_pixel_budget(self):
         views = [configured(style, ambient=True) for style in STYLES]

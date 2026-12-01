@@ -7,8 +7,8 @@ android {
         applicationId = "com.luisfelipe.crazyeyes.watchface.shake"
         minSdk = 33
         targetSdk = 36
-        versionCode = 18
-        versionName = "0.1.17-experimental"
+        versionCode = 19
+        versionName = "0.1.18-experimental"
     }
     buildTypes {
         getByName("debug") {

@@ -148,10 +148,10 @@
           <ListOption id="monster">
             <Group name="left_frame_monster" x="0" y="0" width="153" height="207">
             <Group name="alien_layer_1" x="0" y="0" width="153" height="207" angle="-19">
-            <Group name="alien_layer_2" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="6" y="-27" width="141" height="190"><Fill color="#4AA661" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="6" y="55" width="141" height="190"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
-            <Group name="alien_layer_3" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#000000" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_2" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-83" y="6" width="220" height="195"><Fill color="#939BA3" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="16" y="6" width="220" height="195"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_3" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#000000" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
             </Group></Group>
           </ListOption>
         </ListConfiguration>
@@ -187,7 +187,7 @@
                   <Group name="left_background_monster" x="0" y="0" width="153" height="207">
                     <PartDraw x="0" y="0" width="153" height="207">
                       <Rectangle x="0" y="0" width="153" height="207">
-                        <Fill color="#DDF3DD" />
+                        <Fill color="#141A21" />
                       </Rectangle>
                     </PartDraw>
                   </Group>
@@ -267,12 +267,14 @@
                               </PartDraw>
                             </ListOption>
                             <ListOption id="monster">
-                              <PartDraw x="0" y="0" width="72" height="72">
+                              <Group name="grey_pupil_1" x="0" y="0" width="72" height="72"><PartDraw x="0" y="0" width="72" height="72" alpha="45">
 <Ellipse x="0.333" y="0.333" width="71.333" height="71.333"><Fill color="[CONFIGURATION.eye_color.0]" /></Ellipse>
-<Ellipse x="6" y="6" width="60" height="60"><Fill color="#06080D" /></Ellipse>
-<Ellipse x="18" y="14" width="13" height="13"><Fill color="#FFFFFF" /></Ellipse>
-<Ellipse x="45" y="43" width="7" height="7"><Fill color="#B0FFFFFF" /></Ellipse>
 </PartDraw>
+<PartDraw x="0" y="0" width="72" height="72">
+<Ellipse x="7" y="7" width="58" height="58"><Fill color="#0A0D12" /></Ellipse>
+<Ellipse x="18" y="14" width="13" height="13"><Fill color="#E9F1F6" /></Ellipse>
+<Ellipse x="45" y="43" width="7" height="7"><Fill color="#A0C2D3E5" /></Ellipse>
+</PartDraw></Group>
                             </ListOption>
                           </ListConfiguration>
                         </Group>
@@ -345,12 +347,14 @@
                             </PartDraw>
                           </ListOption>
                           <ListOption id="monster">
-                            <PartDraw x="0" y="0" width="72" height="72">
+                            <Group name="grey_pupil_2" x="0" y="0" width="72" height="72"><PartDraw x="0" y="0" width="72" height="72" alpha="45">
 <Ellipse x="0.333" y="0.333" width="71.333" height="71.333"><Fill color="[CONFIGURATION.eye_color.0]" /></Ellipse>
-<Ellipse x="6" y="6" width="60" height="60"><Fill color="#06080D" /></Ellipse>
-<Ellipse x="18" y="14" width="13" height="13"><Fill color="#FFFFFF" /></Ellipse>
-<Ellipse x="45" y="43" width="7" height="7"><Fill color="#B0FFFFFF" /></Ellipse>
 </PartDraw>
+<PartDraw x="0" y="0" width="72" height="72">
+<Ellipse x="7" y="7" width="58" height="58"><Fill color="#0A0D12" /></Ellipse>
+<Ellipse x="18" y="14" width="13" height="13"><Fill color="#E9F1F6" /></Ellipse>
+<Ellipse x="45" y="43" width="7" height="7"><Fill color="#A0C2D3E5" /></Ellipse>
+</PartDraw></Group>
                           </ListOption>
                         </ListConfiguration>
                       </Group>
@@ -409,8 +413,8 @@
             </ListOption>
             <ListOption id="monster">
               <Group name="left_opening_monster" x="0" y="0" width="153" height="207" renderMode="MASK">
-              <Group name="alien_layer_4" x="0" y="0" width="153" height="207" angle="-19"><Group name="alien_layer_5" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw>
-              <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group></Group></Group>
+              <Group name="alien_layer_4" x="0" y="0" width="153" height="207" angle="-19"><Group name="alien_layer_5" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw>
+              <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group></Group></Group>
             </ListOption>
           </ListConfiguration>
         </Group>
@@ -535,10 +539,10 @@
           <ListOption id="monster">
             <Group name="right_frame_monster" x="0" y="0" width="153" height="207">
             <Group name="alien_layer_6" x="0" y="0" width="153" height="207" angle="19">
-            <Group name="alien_layer_7" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="6" y="-27" width="141" height="190"><Fill color="#4AA661" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="6" y="55" width="141" height="190"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
-            <Group name="alien_layer_8" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#000000" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_7" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-83" y="6" width="220" height="195"><Fill color="#939BA3" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="16" y="6" width="220" height="195"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_8" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#000000" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
             </Group></Group>
           </ListOption>
         </ListConfiguration>
@@ -574,7 +578,7 @@
                   <Group name="right_background_monster" x="0" y="0" width="153" height="207">
                     <PartDraw x="0" y="0" width="153" height="207">
                       <Rectangle x="0" y="0" width="153" height="207">
-                        <Fill color="#DDF3DD" />
+                        <Fill color="#141A21" />
                       </Rectangle>
                     </PartDraw>
                   </Group>
@@ -654,12 +658,14 @@
                               </PartDraw>
                             </ListOption>
                             <ListOption id="monster">
-                              <PartDraw x="0" y="0" width="72" height="72">
+                              <Group name="grey_pupil_3" x="0" y="0" width="72" height="72"><PartDraw x="0" y="0" width="72" height="72" alpha="45">
 <Ellipse x="0.333" y="0.333" width="71.333" height="71.333"><Fill color="[CONFIGURATION.eye_color.0]" /></Ellipse>
-<Ellipse x="6" y="6" width="60" height="60"><Fill color="#06080D" /></Ellipse>
-<Ellipse x="18" y="14" width="13" height="13"><Fill color="#FFFFFF" /></Ellipse>
-<Ellipse x="45" y="43" width="7" height="7"><Fill color="#B0FFFFFF" /></Ellipse>
 </PartDraw>
+<PartDraw x="0" y="0" width="72" height="72">
+<Ellipse x="7" y="7" width="58" height="58"><Fill color="#0A0D12" /></Ellipse>
+<Ellipse x="18" y="14" width="13" height="13"><Fill color="#E9F1F6" /></Ellipse>
+<Ellipse x="45" y="43" width="7" height="7"><Fill color="#A0C2D3E5" /></Ellipse>
+</PartDraw></Group>
                             </ListOption>
                           </ListConfiguration>
                         </Group>
@@ -732,12 +738,14 @@
                             </PartDraw>
                           </ListOption>
                           <ListOption id="monster">
-                            <PartDraw x="0" y="0" width="72" height="72">
+                            <Group name="grey_pupil_4" x="0" y="0" width="72" height="72"><PartDraw x="0" y="0" width="72" height="72" alpha="45">
 <Ellipse x="0.333" y="0.333" width="71.333" height="71.333"><Fill color="[CONFIGURATION.eye_color.0]" /></Ellipse>
-<Ellipse x="6" y="6" width="60" height="60"><Fill color="#06080D" /></Ellipse>
-<Ellipse x="18" y="14" width="13" height="13"><Fill color="#FFFFFF" /></Ellipse>
-<Ellipse x="45" y="43" width="7" height="7"><Fill color="#B0FFFFFF" /></Ellipse>
 </PartDraw>
+<PartDraw x="0" y="0" width="72" height="72">
+<Ellipse x="7" y="7" width="58" height="58"><Fill color="#0A0D12" /></Ellipse>
+<Ellipse x="18" y="14" width="13" height="13"><Fill color="#E9F1F6" /></Ellipse>
+<Ellipse x="45" y="43" width="7" height="7"><Fill color="#A0C2D3E5" /></Ellipse>
+</PartDraw></Group>
                           </ListOption>
                         </ListConfiguration>
                       </Group>
@@ -796,8 +804,8 @@
             </ListOption>
             <ListOption id="monster">
               <Group name="right_opening_monster" x="0" y="0" width="153" height="207" renderMode="MASK">
-              <Group name="alien_layer_9" x="0" y="0" width="153" height="207" angle="19"><Group name="alien_layer_10" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw>
-              <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group></Group></Group>
+              <Group name="alien_layer_9" x="0" y="0" width="153" height="207" angle="19"><Group name="alien_layer_10" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw>
+              <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group></Group></Group>
             </ListOption>
           </ListConfiguration>
         </Group>
@@ -923,17 +931,17 @@
           <Group name="ambient_shape_monster" x="0" y="0" width="450" height="450">
             <Group name="ambient_shape_monster_left" x="54" y="122" width="153" height="207">
             <Group name="alien_layer_11" x="0" y="0" width="153" height="207" angle="-19">
-            <Group name="alien_layer_12" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="6" y="-27" width="141" height="190"><Fill color="#707780" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="6" y="55" width="141" height="190"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
-            <Group name="alien_layer_13" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#000000" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_12" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-83" y="6" width="220" height="195"><Fill color="#707780" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="16" y="6" width="220" height="195"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_13" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#000000" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
             </Group></Group>
             <Group name="ambient_shape_monster_right" x="243" y="122" width="153" height="207">
             <Group name="alien_layer_14" x="0" y="0" width="153" height="207" angle="19">
-            <Group name="alien_layer_15" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="6" y="-27" width="141" height="190"><Fill color="#707780" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="6" y="55" width="141" height="190"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
-            <Group name="alien_layer_16" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="14" y="-19" width="125" height="174"><Fill color="#000000" /></Ellipse></PartDraw>
-            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="14" y="63" width="125" height="174"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_15" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-83" y="6" width="220" height="195"><Fill color="#707780" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="16" y="6" width="220" height="195"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
+            <Group name="alien_layer_16" x="0" y="0" width="153" height="207"><PartDraw x="0" y="0" width="153" height="207"><Ellipse x="-75" y="14" width="204" height="179"><Fill color="#000000" /></Ellipse></PartDraw>
+            <PartDraw x="0" y="0" width="153" height="207" renderMode="MASK"><Ellipse x="24" y="14" width="204" height="179"><Fill color="#FFFFFF" /></Ellipse></PartDraw></Group>
             </Group></Group>
           </Group>
         </ListOption>
